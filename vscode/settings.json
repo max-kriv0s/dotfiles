@@ -72,7 +72,7 @@
   "workbench.startupEditor": "none",
   "workbench.sideBar.location": "right",
   "workbench.activityBar.location": "top",
-  "workbench.colorTheme": "Kanagawa Dragon",
+  "workbench.colorTheme": "Catppuccin Mocha",
   "workbench.tree.indent": 10,
   "workbench.list.smoothScrolling": true,
   "workbench.secondarySideBar.defaultVisibility": "hidden",
